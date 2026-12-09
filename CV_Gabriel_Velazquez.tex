@@ -17,14 +17,14 @@
 \setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0pt}
 \titleformat{\section}{\fontsize{14}{16}\selectfont\bfseries\color{black}}{}{0pt}{}[\vspace{-8pt}\hspace*{0pt}]
-\newcommand{\cvsection}[1]{\par\Needspace{5\baselineskip}\vspace{9pt}{\fontsize{14}{16}\selectfont\bfseries\color{black}#1\enspace\leaders\hrule height .6pt\hfill\kern0pt}\par\vspace{5pt}}
+\newcommand{\cvsection}[1]{\par\Needspace{5\baselineskip}\vspace{6pt}{\fontsize{14}{16}\selectfont\bfseries\color{black}#1\enspace\leaders\hrule height .6pt\hfill\kern0pt}\par\vspace{3pt}}
 \renewcommand{\section}[1]{\cvsection{#1}}
 \renewcommand{\small}{\fontsize{9}{11}\selectfont}
 \newcommand{\resumeSubHeadingListStart}{}
 \newcommand{\resumeSubHeadingListEnd}{}
-\newcommand{\resumeSubheading}[4]{\par\Needspace{5\baselineskip}\vspace{4pt}\begin{tabularx}{\textwidth}{@{}X r@{}}{\fontsize{10}{12}\selectfont\bfseries #1}&{\fontsize{9}{11}\selectfont\itshape #2}\\{\fontsize{9}{11}\selectfont #3}&{\fontsize{8}{10}\selectfont\itshape #4}\end{tabularx}\par}
-\newcommand{\resumeProjectHeading}[2]{\par\Needspace{3\baselineskip}\vspace{5pt}\begin{tabularx}{\textwidth}{@{}X r@{}}{\small #1}&{\fontsize{8}{10}\selectfont\itshape #2}\end{tabularx}\par}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=11pt,label=\textbullet,itemsep=1pt,topsep=3pt,parsep=0pt]}
+\newcommand{\resumeSubheading}[4]{\par\Needspace{5\baselineskip}\vspace{2.5pt}\begin{tabularx}{\textwidth}{@{}X r@{}}{\fontsize{10}{12}\selectfont\bfseries #1}&{\fontsize{9}{11}\selectfont\itshape #2}\\{\fontsize{9}{11}\selectfont #3}&{\fontsize{8}{10}\selectfont\itshape #4}\end{tabularx}\par}
+\newcommand{\resumeProjectHeading}[2]{\par\Needspace{3\baselineskip}\vspace{4pt}\begin{tabularx}{\textwidth}{@{}X r@{}}{\small #1}&{\fontsize{8}{10}\selectfont\itshape #2}\end{tabularx}\par}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=11pt,label=\textbullet,itemsep=1pt,topsep=2pt,parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}}
 \newcommand{\resumeItem}[1]{\item #1}
 \begin{document}
@@ -84,26 +84,27 @@
 \section{Projects}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {\href{https://blog.udlap.mx/blog/2026/06/30/oro-para-estudiantes-de-la-udlap-en-certamen-iberoamericano-de-ciencia-y-tecnologia/}{Ibero-American Infomatrix Final}}{San Luis Potosi, Mexico}
-      {AI Developer -- Visual Assistant for the Visually Impaired}{Mar 2026}
+      {\href{https://blog.udlap.mx/blog/2026/06/30/oro-para-estudiantes-de-la-udlap-en-certamen-iberoamericano-de-ciencia-y-tecnologia/}{VIZ-AI -- Ibero-American Infomatrix Final}}{San Luis Potosi, Mexico}
+      {AI Developer -- Offline Wearable Visual Assistant}{Jun 2026}
       \resumeItemListStart
-        \resumeItem{Developed an AI visual assistant integrating multimodal LLMs with YOLO object detection to provide real-time environmental audio feedback.}
-        \resumeItem{Engineered a low-latency video streaming pipeline over Wi-Fi utilizing an Arduino UNO Q to transmit real-time webcam feeds.}
+        \resumeItem{Developed an offline wearable AI visual assistant integrating multimodal LLMs with YOLO object detection to provide real-time environmental audio feedback (97\% obstacle-detection usefulness across $n=15$ users).}
+        \resumeItem{Engineered a low-latency local Wi-Fi video streaming pipeline utilizing an Arduino UNO Q to transmit real-time webcam feeds.}
       \resumeItemListEnd
 
     \resumeSubheading
-      {NASA Space Apps Challenge}{Puebla, Mexico}
-      {AI \& iOS Developer}{Oct 2024, 2025}
+      {\href{https://github.com/Cabezones-de-la-NASA/MarsWalker}{Alone in Mars (MarsWalker) -- NASA Space Apps Challenge 2026}}{Puebla, Mexico}
+      {Physics Simulation \& Data Pipeline Developer -- Best Technological Innovation Award}{Nov 2026}
       \resumeItemListStart
-        \resumeItem{\textbf{2025 (Air Quality):} Engineered the predictive core using deep learning (LSTM) and XGBoost for forecasting, and integrated LLMs for a health-focused platform.}
-        \resumeItem{\textbf{2024 (Exoplanet Mapping):} Built a Swift iOS interface for real-time star mapping utilizing open-source NASA datasets, rendering celestial bodies.}
+        \resumeItem{Built an interactive 3D Martian EVA mission planner and surface survival simulator around Jezero Crater using real NASA CTX (20\,m/px) and HiRISE (1\,m/px) elevation data.}
+        \resumeItem{Modeled Martian gravity ($3.71\,\mathrm{m/s^2}$), terrain slope limits, metabolic oxygen consumption, and dynamic dust storms integrated with a 6$\times$6 rover, 360\textdegree{} habitat inspector, and offline AI rover companion.}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Apple Swift Challenge \& iOS Development Lab}{Puebla, Mexico}
-      {Native iOS App Developer}{May 2025}
+      {\href{https://github.com/RoshTzsche/gota_poblana}{Gota Poblana -- Hackatón Puebla 2026}}{Puebla, Mexico}
+      {Embedded Control \& Systems Developer -- 2nd Place (State Level)}{Nov 2026}
       \resumeItemListStart
-        \resumeItem{Built native iOS applications in Swift, applying UI/UX principles for end-to-end deployment in a competitive hackathon environment.}
+        \resumeItem{Engineered an offline adaptive pH monitoring and dosing system maximizing free-chlorine ($\mathrm{HOCl}$) disinfection under NOM-127 using ESP32-S3 firmware (\textit{pulse--wait--learn} loop) and MQTT over WebSocket.}
+        \resumeItem{Developed a cross-platform Flutter client coupled with a deterministic hardware-in-the-loop ESP32-S3 simulator validating flow calibration, network latency, and safe asymmetric dosing.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -123,12 +124,14 @@
 \section{Scholarships \& Awards}
 \begingroup
 \small
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \begin{tabularx}{\textwidth}{@{}>{\raggedleft\arraybackslash\color{graytext}}p{2.5cm}@{\hspace{12pt}}>{\raggedright\arraybackslash}X@{\hspace{12pt}}>{\raggedleft\arraybackslash\itshape}p{2.7cm}@{}}
-  \raisebox{9pt}[\height][\depth]{2024 -- 2028} & \textbf{\href{https://oem.com.mx/elsoldepuebla/local/udlap-lanza-convocatoria-para-primera-generacion-del-equipo-representativo-stem-13516576}{Full Academic Excellence STEM Scholarship (100\% Tuition)}}, UDLAP.\newline Highly competitive merit-based scholarship awarded to top-tier STEM talent, covering full tuition. & Puebla, Mexico \\[3pt]
-  \raisebox{9pt}[\height][\depth]{2026} & \textbf{International Gold Medalist \& Argentina 2026 Qualifier}, \href{https://blog.udlap.mx/blog/2026/06/30/oro-para-estudiantes-de-la-udlap-en-certamen-iberoamericano-de-ciencia-y-tecnologia/}{Ibero-American Infomatrix Final} & San Luis Potosi, Mexico \\[3pt]
-  \raisebox{9pt}[\height][\depth]{2025} & \textbf{National Finalist (5th Place Regional)}, iOS Development Lab Hackathon & Puebla, Mexico \\[3pt]
-  \raisebox{9pt}[\height][\depth]{2024} & \textbf{National Competitor}, Mexican National Physics Olympiad & Online\\[3pt]
+  \raisebox{9pt}[\height][\depth]{2024 -- 2028} & \textbf{\href{https://oem.com.mx/elsoldepuebla/local/udlap-lanza-convocatoria-para-primera-generacion-del-equipo-representativo-stem-13516576}{Full Academic Excellence STEM Scholarship (100\% Tuition)}}, UDLAP.\newline Highly competitive merit-based scholarship awarded to top-tier STEM talent, covering full tuition. & Puebla, Mexico \\[2pt]
+  \raisebox{9pt}[\height][\depth]{2026} & \textbf{Best Technological Innovation Award}, \href{https://github.com/Cabezones-de-la-NASA/MarsWalker}{NASA Space Apps Puebla} (Alone in Mars) & Puebla, Mexico \\[2pt]
+  \raisebox{9pt}[\height][\depth]{2026} & \textbf{2nd Place (State Level)}, \href{https://github.com/RoshTzsche/gota_poblana}{Hackatón Puebla 2026} (Gota Poblana) & Puebla, Mexico \\[2pt]
+  \raisebox{9pt}[\height][\depth]{2026} & \textbf{International Gold Medalist \& Argentina 2026 Qualifier}, \href{https://blog.udlap.mx/blog/2026/06/30/oro-para-estudiantes-de-la-udlap-en-certamen-iberoamericano-de-ciencia-y-tecnologia/}{Ibero-American Infomatrix Final} & San Luis Potosi, Mexico \\[2pt]
+  \raisebox{9pt}[\height][\depth]{2025} & \textbf{National Finalist (5th Place Regional)}, iOS Development Lab Hackathon & Puebla, Mexico \\[2pt]
+  \raisebox{9pt}[\height][\depth]{2024} & \textbf{National Competitor}, Mexican National Physics Olympiad & Online\\[2pt]
   \raisebox{9pt}[\height][\depth]{2023} & \textbf{4th Place (State Level)}, Mexican Physics Olympiad & Puebla, Mexico \\
 \end{tabularx}
 \par
